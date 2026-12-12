@@ -20,6 +20,10 @@ build/editor/host/lb-editor --game ~/Git/half-life/xash3d-fwgs-apple-arm64/valve
 # lb-editor: open http://127.0.0.1:8090/?token=…
 ```
 
+`make editor` does both, building the page only when its sources changed (`GAME=<valve dir>` for another game).
+`make editor-dev` is for work on the page: vite serves it on `127.0.0.1:5173` and reloads it as it changes, over the
+API of an `lb-editor` started with it. Open `lb-editor`'s link first (it sets the cookie), then vite's.
+
 Next to a server on another machine, run a Linux build there as the user that runs the game server, and open the
 page through an SSH tunnel:
 

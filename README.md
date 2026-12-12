@@ -171,6 +171,8 @@ run them from their own console.
 ## Building
 
 Requires Rust 1.94 (`rust-toolchain.toml`), CMake 3.22+ and Ninja; the Rust staticlib is linked via Corrosion.
+The `Makefile` has shortcuts for the commands below, the map editor, the observer and the test stand: `make help`
+lists them (`make build`, `make check`, `make editor`, `make observer-demo`, `make stand-run`, ...).
 
 ```sh
 # macOS (Xash3D test stand)
